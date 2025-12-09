@@ -1,5 +1,7 @@
 package com.usal;
-
+/**
+ * Clase que representa una persona con nombre y apellido.
+ */
 public class Persona {
     String nombre;
     String apellido;
