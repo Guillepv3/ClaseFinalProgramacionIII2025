@@ -1,0 +1,51 @@
+@options
+@packages
+-classpath
+'C:/Users/gpvgu/.m2/repository/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar;C:/Users/gpvgu/.m2/repository/com/google/errorprone/error_prone_annotations/2.41.0/error_prone_annotations-2.41.0.jar'
+-encoding
+'UTF-8'
+-protected
+-source
+'1.8'
+-sourcepath
+'c:/Users/gpvgu/OneDrive/Escritorio/Ing_Informática/Segundo_curso/ClaseFinalProgramacionIII2025/miprimerprojectomaven/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'c:/Users/gpvgu/OneDrive/Escritorio/Ing_Informática/Segundo_curso/ClaseFinalProgramacionIII2025/miprimerprojectomaven/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'miprimerprojectomaven 1.0-SNAPSHOT API'
+-linkoffline
+'https://docs.oracle.com/javase/8/docs/api' 'c:/Users/gpvgu/OneDrive/Escritorio/Ing_Informática/Segundo_curso/ClaseFinalProgramacionIII2025/miprimerprojectomaven/target/javadoc-bundle-options'
+-use
+-version
+-windowtitle
+'miprimerprojectomaven 1.0-SNAPSHOT API'
+com.usal
+C:\Users\gpvgu\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar = 1765301653614
+C:\Users\gpvgu\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar = 1765301654406
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\src\main\java = 1765300886905
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\allclasses-index.html = 1765302866737
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\allpackages-index.html = 1765302866742
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\copy.svg = 1765302866850
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\element-list = 1765302866636
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\help-doc.html = 1765302866820
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\index-all.html = 1765302866772
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\index.html = 1765302866779
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\link.svg = 1765302866852
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\member-search-index.js = 1765302866752
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\module-search-index.js = 1765302866746
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\overview-tree.html = 1765302866714
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\package-search-index.js = 1765302866747
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\script.js = 1765302866847
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\search-page.js = 1765302866863
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\search.html = 1765302866776
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\search.js = 1765302866858
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\stylesheet.css = 1765302866841
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\tag-search-index.js = 1765302866753
+c:\Users\gpvgu\OneDrive\Escritorio\Ing_Informática\Segundo_curso\ClaseFinalProgramacionIII2025\miprimerprojectomaven\target\site\apidocs\type-search-index.js = 1765302866749
